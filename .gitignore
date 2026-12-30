@@ -1,0 +1,6 @@
+# secrets
+.env
+
+# made by uv and Python
+.venv/
+__pycache__/

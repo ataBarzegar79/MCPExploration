@@ -1,1 +1,32 @@
-# MCPExploration
+# Paper Guide
+
+Getting into a new research topic is hard when you don't know which paper to open first. Paper Guide is a small MCP server that lets an AI app search [OpenAlex](https://openalex.org), a free index of research papers, and help you decide where to start.
+
+It's early. The project is set up, but there are no tools yet. Search comes first, then reading lists and finding the papers everyone else cites. The [issues](https://github.com/ataBarzegar79/MCPExploration/issues) have the plan.
+
+## Why an MCP server?
+
+A script that calls the OpenAlex API would only help the person running it. A command line tool gets a bit further, but the AI has to be able to run commands, and most chat apps can't do that.
+
+With MCP the server is written once, and any app that supports it can use the same tools. Once it's online, you'd only need the URL.
+
+## Running it
+
+You need [uv](https://docs.astral.sh/uv/) and an [OpenAlex API key](https://openalex.org/settings/api).
+
+```
+git clone https://github.com/ataBarzegar79/MCPExploration.git
+cd MCPExploration
+uv sync
+cp .env.example .env
+```
+
+Put your key in `.env`, then:
+
+```
+uv run --env-file .env paper-guide
+```
+
+For now it just says hello.
+
+This is a small project and the goal is just to learn MCP.
