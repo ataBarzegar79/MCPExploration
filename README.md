@@ -29,10 +29,10 @@ uv run --env-file .env paper-guide
 
 It will look like nothing happens. That's fine, it's waiting for an MCP client to connect.
 
-The tests don't need a key:
+To try the tools yourself without an AI app, open the server in the [MCP Inspector](https://github.com/modelcontextprotocol/inspector) (needs Node.js):
 
 ```
-uv run python -m pytest
+npx "@modelcontextprotocol/inspector" uv run --env-file .env paper-guide
 ```
 
 This is a small project and the goal is just to learn MCP.
