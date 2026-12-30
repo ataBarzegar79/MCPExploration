@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "paper-guide": {
+      "type": "stdio",
+      "command": "uv",
+      "args": [
+        "run",
+        "--env-file",
+        ".env",
+        "paper-guide"
+      ],
+      "env": {}
+    }
+  }
+}

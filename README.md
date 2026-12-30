@@ -35,4 +35,12 @@ To try the tools yourself without an AI app, open the server in the [MCP Inspect
 npx "@modelcontextprotocol/inspector" uv run --env-file .env paper-guide
 ```
 
+## Using it from Claude Code
+
+The setup is already in `.mcp.json`. Once your key is in `.env`, start `claude` in this folder and approve `paper-guide` when it asks. Then just ask about papers, you don't have to mention the tool:
+
+> What are some important papers about retrieval-augmented generation?
+
+If it can't connect, check that you have a `.env` file.
+
 This is a small project and the goal is just to learn MCP.
