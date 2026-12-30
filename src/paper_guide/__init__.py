@@ -1,2 +1,3 @@
-def main() -> None:
-    print("Hello from paper-guide!")
+from paper_guide.server import main
+
+__all__ = ["main"]

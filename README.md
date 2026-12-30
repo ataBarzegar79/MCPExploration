@@ -2,7 +2,7 @@
 
 Getting into a new research topic is hard when you don't know which paper to open first. Paper Guide is a small MCP server that lets an AI app search [OpenAlex](https://openalex.org), a free index of research papers, and help you decide where to start.
 
-It's early. The project is set up, but there are no tools yet. Search comes first, then reading lists and finding the papers everyone else cites. The [issues](https://github.com/ataBarzegar79/MCPExploration/issues) have the plan.
+It's early. There's one tool so far, `search_papers`: give it a topic and you get back up to 25 papers with their title, year and citation count. Reading lists and finding the papers everyone else cites come later. The [issues](https://github.com/ataBarzegar79/MCPExploration/issues) have the plan.
 
 ## Why an MCP server?
 
@@ -27,6 +27,12 @@ Put your key in `.env`, then:
 uv run --env-file .env paper-guide
 ```
 
-For now it just says hello.
+It will look like nothing happens. That's fine, it's waiting for an MCP client to connect.
+
+The tests don't need a key:
+
+```
+uv run python -m pytest
+```
 
 This is a small project and the goal is just to learn MCP.
