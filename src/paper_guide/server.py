@@ -32,7 +32,7 @@ def search_papers(
             "per_page": limit,
             "select": "id,title,publication_year,cited_by_count",
         },
-        headers={"Authorization": f"Bearer {os.environ['OPENALEX_API_KEY']}"},
+        headers={"Authorization": f"Bearer {os.environ['OPENALEX_API_KEY'].strip()}"},
     )
     response.raise_for_status()
     return [shorten_paper(paper) for paper in response.json()["results"]]
