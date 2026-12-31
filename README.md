@@ -41,6 +41,8 @@ The setup is already in `.mcp.json`. Once your key is in `.env`, start `claude` 
 
 > What are some important papers about retrieval-augmented generation?
 
+There's also a short guide on how to read a paper. Type `@` and pick it to add it to your message.
+
 If it can't connect, check that you have a `.env` file.
 
 This is a small project and the goal is just to learn MCP.

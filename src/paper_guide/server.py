@@ -1,4 +1,5 @@
 import os
+from pathlib import Path
 from typing import Annotated
 
 import httpx2
@@ -80,6 +81,12 @@ def search_papers(
         }
     )
     return [shorten_paper(paper) for paper in answer["results"]]
+
+
+@mcp.resource("guide://how-to-read-a-paper", mime_type="text/markdown")
+def how_to_read_a_paper() -> str:
+    """Short steps for reading a research paper, from a first look to a close read."""
+    return Path(__file__).with_name("how_to_read_a_paper.md").read_text(encoding="utf-8")
 
 
 def main() -> None:
